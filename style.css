@@ -1,0 +1,130 @@
+/* Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Video Background */
+#bg-video {
+    position: fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+.overlay {
+    position: fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.3);
+    z-index:-1;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    top:0; left:0;
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgba(0,0,0,0.7);
+    z-index:10;
+    box-sizing: border-box;
+}
+nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00c3ff;
+}
+nav .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin:0;
+    padding:0;
+}
+nav .nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.3s;
+}
+nav .nav-links li a:hover {
+    color: #ffdd00;
+    text-decoration: underline;
+}
+
+/* Navbar responsive */
+@media (max-width: 768px){
+    nav {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    nav .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+    }
+}
+
+/* Hero Images */
+.hero-images {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 120px 20px 50px; /* leave space for navbar */
+    flex-wrap: wrap;
+}
+.hero-item {
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.hero-item img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #fff;
+}
+.hero-item h3 {
+    margin-top: 10px;
+    color: #fff;
+}
+.hero-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Sections */
+.card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(5px);
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 800px;
+    color: #fff;
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card h2 {
+    margin-top:0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #ccc;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
